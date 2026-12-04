@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yan Quirino | Portfólio</title>
+  <meta name="description" content="Portfólio pessoal de Yan Quirino, estudante de Ciência da Computação.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#inicio">Yan Quirino</a>
+      <nav aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button" aria-pressed="false">Modo escuro</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="container hero">
+      <div>
+        <p class="eyebrow">Estudante de Ciência da Computação</p>
+        <h1>Olá, sou <span>Yan Quirino</span>.</h1>
+        <p class="intro">Desenvolvedor em formação, interessado em programação, desenvolvimento web e tecnologia.</p>
+        <div class="hero-links">
+          <a class="button" href="#projetos">Ver meus projetos</a>
+          <a class="button button-outline" href="https://github.com/Yan-Quirino-Vasconcelos" target="_blank" rel="noopener noreferrer">Meu GitHub ↗</a>
+        </div>
+      </div>
+      <div class="avatar" aria-hidden="true">YQ</div>
+    </section>
+
+    <section id="sobre" class="container section">
+      <h2>Sobre mim</h2>
+      <p>Sou estudante de Bacharelado em Ciência da Computação na Universidade da Amazônia (UNAMA), em Belém-PA. Busco uma oportunidade de estágio na área de Tecnologia da Informação para aplicar meus conhecimentos, aprender novas tecnologias e desenvolver minha experiência profissional.</p>
+    </section>
+
+    <section id="habilidades" class="container section">
+      <h2>Habilidades</h2>
+      <div class="tags">
+        <span>Java — intermediário</span>
+        <span>JavaScript — intermediário</span>
+        <span>HTML — básico</span>
+        <span>CSS — básico</span>
+        <span>Python</span>
+        <span>SQL</span>
+        <span>GitHub</span>
+        <span>VS Code</span>
+        <span>Suporte técnico</span>
+        <span>Redes básicas</span>
+      </div>
+    </section>
+
+    <section id="projetos" class="container section">
+      <h2>Projetos</h2>
+      <div class="projects">
+        <article class="card project">
+          <div class="project-icon" aria-hidden="true">🛒</div>
+          <h3>Loja virtual (E-commerce)</h3>
+          <p>Site básico de vendas desenvolvido como projeto pessoal, com apresentação de produtos e estrutura de uma loja online.</p>
+          <p class="project-tech">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="card project">
+          <div class="project-icon" aria-hidden="true">📦</div>
+          <h3>Automação de inventário</h3>
+          <p>Projeto pessoal voltado à organização e automação de informações de inventário.</p>
+          <p class="project-tech">Projeto pessoal</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="cursos" class="container section">
+      <h2>Cursos</h2>
+      <ul class="course-list">
+        <li>Programação em Python — Fundação Bradesco (2026)</li>
+        <li>Administrando Banco de Dados — Fundação Bradesco (2026)</li>
+        <li>Fundamentos de TI — Fundação Bradesco (2026)</li>
+        <li>Java — Codecademy</li>
+        <li>JavaScript e HTML — The Odin Project</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="container section contact">
+      <h2>Contato</h2>
+      <p>Quer conversar sobre oportunidades ou projetos? Entre em contato.</p>
+      <p><a href="mailto:yanquirino415@gmail.com">yanquirino415@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/yanquirino" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+      <p><a href="https://github.com/Yan-Quirino-Vasconcelos" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> Yan Quirino · Matrícula 04206361<br>
+       Trabalho de Webcoding (Prof. Alan) — UNAMA Parque Shopping. Feito com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
